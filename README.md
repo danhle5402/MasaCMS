@@ -1,4 +1,5 @@
 **Summary**
+
 An Open Redirect vulnerability was identified in [Application Name] due to improper handling of scheme-relative URLs (//). The application incorrectly interprets paths beginning with double slashes as internal paths, leading to unintended redirection to external domains.
 
 **Details**
